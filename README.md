@@ -4,10 +4,10 @@
 
 # LLM Vault
 
-**把散落各处的大模型 API Key 收进一个地方，随手复制、随时看余额。**
+**把散落各处的大模型 API Key 和 SSH 服务器收进一个地方，随手复制、随时看余额、一键连终端。**
 
 [![Download](https://img.shields.io/github/v/release/isdou/llm-vault?label=下载最新版&color=18181b)](https://github.com/isdou/llm-vault/releases/latest)
-![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon-18181b)
+![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%26%20Intel-18181b)
 
 </div>
 
@@ -15,44 +15,47 @@
 
 ## 为什么做这个工具？
 
-申请过好几家大模型平台的人，大概率都遇到过这三个烦心事：
+平时申请的大模型账号和云端服务器一多，大概率都会遇到这几个烦心事：
 
-1. **Key 又长又杂，根本记不住**  
-   DeepSeek、Gemini、火山方舟、OpenRouter、OpenAI、Claude……每家一套 Key，有的还要区分个人号和工作号，贴在备忘录里既乱又不安全。
+1. **Key 和服务器密码又长又杂，根本记不住**  
+   DeepSeek、Gemini、火山方舟、OpenRouter、OpenAI、Claude 的密钥，加上阿里云、腾讯云、VPS 的 IP、端口、登录密码和私钥，散落在备忘录和聊天记录里，既乱又不安全。
 2. **用的时候到处翻，特别打断思路**  
-   写脚本、配项目、填工具设置时，每次都得先切窗口、翻文档、找变量名，再复制粘贴回来。
+   写代码、配环境或要连服务器时，每次都要先切窗口、翻笔记、找命令，再复制粘贴回来。
 3. **不知道还剩多少钱，跑着跑着突然欠费报错**  
    充值分散在十来个官网后台，不逐个登录根本不知道哪家快见底了。
 
-**LLM Vault** 就是专门解决这三件事的 macOS 轻量小工具——不改你电脑里任何其他软件的配置，只把「存 Key、找 Key、看余额」做到最顺手。
+**LLM Vault** 就是专门解决这些事的 macOS 轻量小工具——不改你电脑里任何其他软件的配置，只把「存凭证、找凭证、看余额、连终端」做到最顺手。
 
 ---
 
 ## 它能帮你做什么
 
-- **安全收好每一把 Key**  
-  所有密钥只加密保存在你自己的电脑本地，不上传任何服务器；平时自动打码隐藏，查看明文后自动重新遮盖，支持导出/恢复本地加密备份。
+- **安全收好每一把 Key 和服务器密码**  
+  所有 API Key、SSH 密码与私钥只加密保存在你自己的电脑本地，不上传任何服务器；平时自动打码隐藏，支持导出和恢复加密备份，换电脑也能一键迁移。
+- **把 SSH 服务器像 API Key 一样管起来**  
+  统一记录服务器名称、IP/域名、端口、用户名、密码、私钥和跳板机；支持一键测通断和延迟，点击即可自动复制密码并直接在 macOS 终端发起连接。
 - **任意软件里 `⌥ + K` 秒搜秒贴**  
-  不用切窗口、不用找图标。按下 `⌥ + K` 呼出悬浮快搜框，输入名字或厂商，回车直接复制 Key 并自动切回刚才的窗口，顺手 `⌘ + V` 就能粘贴（也支持直接复制环境变量或 `.env` 格式）。
-- **顶部菜单栏常驻，一眼看清余额**  
-  关闭主窗口后自动驻留在 macOS 顶部菜单栏，实时显示人民币与美元余额汇总；点开即可一键复制 Key、整块复制所有 `.env`、单独刷新余额或直达官网充值页。
+  不用切窗口、不用找图标。按下 `⌥ + K` 呼出悬浮快搜框，同时搜 API Key 和服务器：选中 Key 回车直接复制并切回原窗口；选中服务器回车复制连接命令、`⌘ + ↵` 直接打开终端连上去。
+- **顶部菜单栏常驻，随时随手取用**  
+  关闭主窗口后自动在顶部菜单栏留一个小图标，点开就能切「API 密钥 / SSH 服务器」，一键复制 Key、整块导出 `.env`、直达官方充值页或打开终端。
 - **余额快见底时提前提醒**  
   给每个账号设好预警线，后台定时自动检查；低于阈值时自动发 macOS 系统通知提醒你去充值。
 
 ---
 
-## 支持的大模型平台
+## 支持的平台
 
-- **自动查询实时余额**：DeepSeek、OpenRouter、硅基流动（SiliconFlow）、Moonshot / Kimi、火山引擎（配置只读账单凭证后可查真实余额）、各类兼容中转站
-- **自动检查可用状态 + 手动预算管理**：Google Gemini、OpenAI、Anthropic Claude、智谱 GLM
+- **大模型自动查余额**：DeepSeek、OpenRouter、硅基流动（SiliconFlow）、Moonshot / Kimi、火山引擎（配置只读账单凭证后可查真实余额）、各类兼容中转站
+- **大模型测活 + 手动预算管理**：Google Gemini、OpenAI、Anthropic Claude、智谱 GLM
+- **SSH 服务器**：阿里云、腾讯云、火山引擎、AWS、Google Cloud、海外 VPS、内网 / NAS 等所有 Linux 服务器
 
 ---
 
 ## 下载与安装
 
-前往 [**Releases 页面**](https://github.com/isdou/llm-vault/releases/latest) 下载最新版本（目前提供 Apple Silicon `M1 / M2 / M3 / M4` 版本）：
+前往 [**Releases 页面**](https://github.com/isdou/llm-vault/releases/latest) 下载最新版本（**Universal 通用版，Apple Silicon 与 Intel Mac 均可使用**）：
 
-1. 下载 `LLM-Vault-v1.0.0-macos-arm64.dmg`（或 `.zip`）
+1. 下载 `LLM-Vault-v1.1.0-macos-universal.dmg`（或 `.zip`）
 2. 双击打开，将 **LLM Vault.app** 拖入「应用程序」文件夹即可使用
 
 > **首次打开提示「无法验证开发者」或「已损坏」？**  
