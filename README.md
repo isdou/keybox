@@ -6,6 +6,7 @@
 
 **把散落各处的大模型 API Key 和 SSH 服务器收进一个地方，随手复制、随时看余额、一键连终端。**
 
+[![Website](https://img.shields.io/badge/官方网站-Keybox-18181b)](https://isdou.github.io/keybox/)
 [![Download](https://img.shields.io/github/v/release/isdou/keybox?label=下载最新版&color=18181b)](https://github.com/isdou/keybox/releases/latest)
 ![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%26%20Intel-18181b)
 ![Notarized](https://img.shields.io/badge/Apple-Developer%20ID%20Notarized-18181b)
@@ -58,7 +59,17 @@
 
 ## 下载与安装
 
-前往 [**Releases 页面**](https://github.com/isdou/keybox/releases/latest) 下载最新版本（**Universal 通用版，Apple Silicon 与 Intel Mac 均可使用**）：
+访问 [**Keybox 官方网站**](https://isdou.github.io/keybox/)，或使用以下任意方式安装（**Universal 通用版，Apple Silicon 与 Intel Mac 均可使用**）：
+
+### 方式一：Homebrew 一行安装（推荐）
+
+```bash
+brew install --cask isdou/tap/keybox
+```
+
+### 方式二：直接下载官方公证安装包
+
+前往 [**Releases 页面**](https://github.com/isdou/keybox/releases/latest) 下载最新版本：
 
 1. 下载 `Keybox-v1.2.2-macos-universal.dmg`（或 `.zip`）
 2. 双击打开，将 **Keybox.app** 拖入「应用程序」文件夹即可直接运行
