@@ -60,7 +60,7 @@
 
 前往 [**Releases 页面**](https://github.com/isdou/keybox/releases/latest) 下载最新版本（**Universal 通用版，Apple Silicon 与 Intel Mac 均可使用**）：
 
-1. 下载 `Keybox-v1.2.1-macos-universal.dmg`（或 `.zip`）
+1. 下载 `Keybox-v1.2.2-macos-universal.dmg`（或 `.zip`）
 2. 双击打开，将 **Keybox.app** 拖入「应用程序」文件夹即可直接运行
 3. 如果你之前用过旧版 **LLM Vault**，首次打开 **Keybox** 会自动无缝迁移原有数据，无需重新录入
 
