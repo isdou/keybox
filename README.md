@@ -8,6 +8,7 @@
 
 [![Download](https://img.shields.io/github/v/release/isdou/keybox?label=下载最新版&color=18181b)](https://github.com/isdou/keybox/releases/latest)
 ![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%26%20Intel-18181b)
+![Notarized](https://img.shields.io/badge/Apple-Developer%20ID%20Notarized-18181b)
 
 </div>
 
@@ -34,12 +35,14 @@
   不用一条条手动重录。经你勾选同意后，可自动发现环境变量、Shell 配置、常见 AI 工具配置、SSH 配置、终端历史以及你指定项目目录里的 API Key 和服务器，自动去重后让你自由勾选导入。
 - **安全收好每一把 Key 和服务器密码**  
   所有 API Key、SSH 密码与私钥只加密保存在你自己的电脑本地，不上传任何服务器；平时自动打码隐藏，支持导出和恢复加密备份，换电脑也能一键迁移。
+- **一键隐私打码模式（`⌘ + ⇧ + H`）**  
+  主窗口与顶部菜单栏下拉面板均支持一键模糊隐藏名称、余额、IP 与密钥，截图分享或屏幕演示时不怕泄密。
 - **把 SSH 服务器像 API Key 一样管起来**  
   统一记录服务器名称、IP/域名、端口、用户名、密码、私钥和跳板机；支持一键测通断和延迟，点击即可自动复制密码并直接在 macOS 终端发起连接。
 - **任意软件里 `⌥ + K` 秒搜秒贴**  
   不用切窗口、不用找图标。按下 `⌥ + K` 呼出悬浮快搜框，同时搜 API Key 和服务器：选中 Key 回车直接复制并切回原窗口；选中服务器回车复制连接命令、`⌘ + ↵` 直接打开终端连上去。
 - **顶部菜单栏常驻，随时随手取用**  
-  关闭主窗口后自动在顶部菜单栏留一个极简小图标，点开就能切「API 密钥 / SSH 服务器」，一键复制 Key、整块导出 `.env`、直达官方充值页或打开终端。
+  关闭主窗口后自动在顶部菜单栏留一个极简小图标，点开就能切「API 密钥 / SSH 服务器」，不抢占当前工作窗口焦点，一键复制 Key、整块导出 `.env`、直达官方充值页或打开终端。
 - **余额快见底时提前提醒**  
   给每个账号设好预警线，后台定时自动检查；低于阈值时自动发 macOS 系统通知提醒你去充值。
 
@@ -57,16 +60,12 @@
 
 前往 [**Releases 页面**](https://github.com/isdou/keybox/releases/latest) 下载最新版本（**Universal 通用版，Apple Silicon 与 Intel Mac 均可使用**）：
 
-1. 下载 `Keybox-v1.2.0-macos-universal.dmg`（或 `.zip`）
-2. 双击打开，将 **Keybox.app** 拖入「应用程序」文件夹即可使用
+1. 下载 `Keybox-v1.2.1-macos-universal.dmg`（或 `.zip`）
+2. 双击打开，将 **Keybox.app** 拖入「应用程序」文件夹即可直接运行
 3. 如果你之前用过旧版 **LLM Vault**，首次打开 **Keybox** 会自动无缝迁移原有数据，无需重新录入
 
-> **首次打开提示「无法验证开发者」或「已损坏」？**  
-> 本应用目前未购买苹果开发者签名，首次打开可在终端运行下面一行命令解除系统隔离提示，之后即可正常打开：
->
-> ```bash
-> xattr -cr "/Applications/Keybox.app"
-> ```
+> **已通过 Apple Developer ID 签名与官方公证**  
+> 本应用已使用 Apple Developer ID 签名并完成苹果官方公证（Notarized）与离线票据装订，直接拖入「应用程序」即可双击打开，无需额外终端授权。
 
 ---
 
